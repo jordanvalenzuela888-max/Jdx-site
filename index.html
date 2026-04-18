@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JDx Hub</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to bottom, #bbb, #000);
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: #111;
+    color: white;
+}
+
+.header input {
+    margin-left: auto;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* GLOW EFFECT */
+.game {
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 15px;
+    transition: 0.2s;
+
+    box-shadow: 0 0 5px white;
+}
+
+.game:hover {
+    box-shadow: 0 0 20px white;
+    transform: scale(1.05);
+}
+
+/* GRID */
+.games {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.game img {
+    width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    object-fit: cover;
+    background: #222;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .game img {
+        width: 65px;
+        height: 65px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h2>JDx Hub</h2>
+    <input type="text" id="search" placeholder="Search...">
+</div>
+
+<div class="games" id="games">
+
+<!-- POPULAR .IO GAMES -->
+
+<a href="https://agar.io" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/4a8035d39c06e9c8d342e20ec4d4d4c1.png">
+<p>Agar.io</p>
+</a>
+
+<a href="https://slither.io" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/12a0ed7c6bc09b73d655c4dd8aa6d4ae.png">
+<p>Slither.io</p>
+</a>
+
+<a href="https://krunker.io" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/7c2a02e0d9b7a9b5e0d8f7c6a3b2a1c9.png">
+<p>Krunker.io</p>
+</a>
+
+<a href="https://shellshock.io" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/8f7e6d5c4b3a2918e7f6d5c4b3a2918e.png">
+<p>Shell Shockers</p>
+</a>
+
+<a href="https://hole-io.com" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/88c4f5d9a18c56460d1f3f75710f7bf4.jpg">
+<p>Hole.io</p>
+</a>
+
+<a href="https://paper-io.com" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/7a46c6b2e27d48b9a7b92b4771c52e2f.png">
+<p>Paper.io</p>
+</a>
+
+<!-- ENDLESS RUNNERS -->
+
+<a href="https://poki.com/en/g/subway-surfers" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/12a0ed7c6bc09b73d655c4dd8aa6d4ae.png">
+<p>Subway Surfers</p>
+</a>
+
+<a href="https://poki.com/en/g/temple-run-2" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d.png">
+<p>Temple Run 2</p>
+</a>
+
+<a href="https://poki.com/en/g/slope" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/9a60d0d0a07c47b0b629ea022f3c0a36.jpg">
+<p>Slope</p>
+</a>
+
+<a href="https://poki.com/en/g/run-3" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d.png">
+<p>Run 3</p>
+</a>
+
+<!-- PUZZLE & STRATEGY -->
+
+<a href="https://2048game.com" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/3b2a1c0d9e8f7a6b5c4d3e2f1a0b9c8d.png">
+<p>2048</p>
+</a>
+
+<a href="https://cookieclicker.com" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/4c3b2a1d0e9f8a7b6c5d4e3f2a1b0c9d.png">
+<p>Cookie Clicker</p>
+</a>
+
+<a href="https://littlealchemy2.com" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/5d4c3b2a1e0f9a8b7c6d5e4f3a2b1c0d.png">
+<p>Little Alchemy 2</p>
+</a>
+
+<a href="https://poki.com/en/g/cut-the-rope" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/6e5d4c3b2a1f0e9d8c7b6a5f4e3d2c1b.png">
+<p>Cut the Rope</p>
+</a>
+
+<!-- ACTION & ARCADE -->
+
+<a href="https://poki.com/en/g/fireboy-and-watergirl" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/7f6e5d4c3b2a1f0e9d8c7b6a5f4e3d2c.png">
+<p>Fireboy & Watergirl</p>
+</a>
+
+<a href="https://poki.com/en/g/happy-wheels" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/8g7f6e5d4c3b2a1f0e9d8c7b6a5f4e3d.png">
+<p>Happy Wheels</p>
+</a>
+
+<a href="https://poki.com/en/g/vex-5" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/9h8g7f6e5d4c3b2a1f0e9d8c7b6a5f4e.png">
+<p>Vex 5</p>
+</a>
+
+<a href="https://poki.com/en/g/stickman-hook" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/0i9h8g7f6e5d4c3b2a1f0e9d8c7b6a5f.png">
+<p>Stickman Hook</p>
+</a>
+
+<!-- SPORTS & RACING -->
+
+<a href="https://poki.com/en/g/basketball-stars" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/1j0i9h8g7f6e5d4c3b2a1f0e9d8c7b6a.png">
+<p>Basketball Stars</p>
+</a>
+
+<a href="https://poki.com/en/g/soccer-skills-euro-cup" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/2k1j0i9h8g7f6e5d4c3b2a1f0e9d8c7b.png">
+<p>Soccer Skills Euro Cup</p>
+</a>
+
+<a href="https://www.crazygames.com/game/moto-x3m" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/2c6d5a46cdbceada277c870ce1c389ee.jpg">
+<p>Moto X3M</p>
+</a>
+
+<a href="https://poki.com/en/g/tunnel-rush" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/3l2k1j0i9h8g7f6e5d4c3b2a1f0e9d8c.png">
+<p>Tunnel Rush</p>
+</a>
+
+<!-- CLASSIC GAMES -->
+
+<a href="https://tetris.com/play-tetris" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/4m3l2k1j0i9h8g7f6e5d4c3b2a1f0e9d.png">
+<p>Tetris</p>
+</a>
+
+<a href="https://playtictactoe.org" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/5n4m3l2k1j0i9h8g7f6e5d4c3b2a1f0e.png">
+<p>Tic Tac Toe</p>
+</a>
+
+<a href="https://www.chess.com/play/online" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/6o5n4m3l2k1j0i9h8g7f6e5d4c3b2a1f.png">
+<p>Chess</p>
+</a>
+
+<a href="https://solitaire.com" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/7p6o5n4m3l2k1j0i9h8g7f6e5d4c3b2a.png">
+<p>Solitaire</p>
+</a>
+
+<!-- ORIGINAL GAMES -->
+
+<a href="https://www.roblox.com/home" class="game">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Roblox_Logo_2022.png">
+<p>Roblox</p>
+</a>
+
+<a href="https://geometrydashlite.org" class="game">
+<img src="https://upload.wikimedia.org/wikipedia/en/4/4f/Geometry_Dash_Logo.png">
+<p>Geometry Dash Lite</p>
+</a>
+
+<a href="https://amongusplay.online" class="game">
+<img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Among_Us_cover_art.jpg">
+<p>Among Us</p>
+</a>
+
+<a href="https://blockblastonline.com" class="game">
+<img src="https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=94,height=94,fit=cover,f=auto/9a60d0d0a07c47b0b629ea022f3c0a36.jpg">
+<p>Block Blast</p>
+</a>
+
+<!-- SOCIAL MEDIA -->
+
+<a href="https://www.tiktok.com" class="game">
+<img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png">
+<p>TikTok</p>
+</a>
+
+<a href="https://discord.com/app" class="game">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111370.png">
+<p>Discord</p>
+</a>
+
+<a href="https://www.instagram.com" class="game">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+<p>Instagram</p>
+</a>
+
+<a href="https://www.snapchat.com" class="game">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111803.png">
+<p>Snapchat</p>
+</a>
+
+<a href="https://www.reddit.com" class="game">
+<img src="https://cdn-icons-png.flaticon.com/512/2111/2111589.png">
+<p>Reddit</p>
+</a>
+
+<!-- UNBLOCK SEARCH -->
+
+<a href="https://www.google.com/search?q=unblocked+games" class="game">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
+<p>Unblock Search</p>
+</a>
+
+</div>
+
+<script>
+const search = document.getElementById("search");
+const games = document.querySelectorAll(".game");
+
+search.addEventListener("input", () => {
+    let value = search.value.toLowerCase();
+
+    games.forEach(game => {
+        let name = game.innerText.toLowerCase();
+        game.style.display = name.includes(value) ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+</html>
